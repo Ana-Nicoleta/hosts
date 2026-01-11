@@ -1,5 +1,7 @@
 #!/bin/bash
 
+echo "Rosca Ana-Nicoleta"
+
 cat /etc/hosts | while read ip_curent nume; do
 	if [ "${ip_curent:0:1}" == "#" ]; then
 		break
